@@ -1,0 +1,261 @@
+beep!	テスト
+upgrade_armor_1_01	プレートアーマー
+upgrade_armor_1_02	頑丈アーマー
+upgrade_armor_2_01	硬化アーマー
+upgrade_armor_2_02	重厚アーマー
+upgrade_armor_3_01	スーパーアーマー
+upgrade_armor_3_02	ウルトラアーマー
+upgrade_armor_reduce	ダメージ軽減
+upgrade_water_1_01	ディープタンク
+upgrade_water_1_02	デュアルタンク
+upgrade_water_2_01	ヒュージタンク
+upgrade_water_2_02	スーパータンク
+upgrade_water_3_01	計り知れぬタンク
+upgrade_water_3_02	底なしタンク
+upgrade_water_process	ウォーターシール
+upgrade_light_1_01	石炭ランタン
+upgrade_light_2_01	オイルランタン
+upgrade_light_3_01	プラズマランタン
+upgrade_pouch_1_01	中型ポーチ
+upgrade_pouch_1_02	大型ポーチ
+upgrade_pouch_1_03	特大ポーチ
+upgrade_pouch_2_01	巨大ポーチ
+upgrade_pouch_2_02	超巨大ポーチ
+upgrade_pouch_3_01	規格外ポーチ
+upgrade_enable_pickaxe	古いツルハシ
+upgrade_pickaxe_pre	研いだツルハシ
+upgrade_pickaxe_1_01	銅のツルハシ
+upgrade_pickaxe_1_02	青銅のツルハシ
+upgrade_pickaxe_1_03	鉄のツルハシ
+upgrade_pickaxe_1_04	鋼のツルハシ
+upgrade_pickaxe_2_01	タングステンのツルハシ
+upgrade_pickaxe_2_02	銀のツルハシ
+upgrade_pickaxe_2_03	金のツルハシ
+upgrade_pickaxe_2_04	白金のツルハシ
+upgrade_pickaxe_3_01	ガーネットのツルハシ
+upgrade_pickaxe_3_02	エメラルドのツルハシ
+upgrade_pickaxe_3_03	ルビーのツルハシ
+upgrade_pickaxe_3_04	ダイヤのツルハシ
+upgrade_pickaxe_speed_1	疾風のツルハシ
+upgrade_pickaxe_damage_1	剛撃のツルハシ
+upgrade_drill_1_01	ドリルマスター
+upgrade_drill_1_02	ドリル・オ・トロン
+upgrade_drill_2_01	ドリルスター
+upgrade_drill_2_02	ハイパードリル
+upgrade_drill_efficiency	改良型油圧装置
+upgrade_punch_1_01	不意打ちパンチ
+upgrade_punch_1_02	ハンマーパンチ
+upgrade_punch_1_03	ノックアウトパンチ
+upgrade_punch_speed	油圧オイル
+upgrade_dynamite	ダイナマイト
+upgrade_ladder	ハシゴ
+upgrade_lamp	ランプ
+upgrade_teleporter	テレポーター
+upgrade_enable_run	スピードブーツ
+upgrade_enable_charge_jump	スチームジャンプ
+upgrade_enable_dynamite	ダイナマイト
+upgrade_enable_drill	ドリル
+upgrade_enable_punch	スチームパンチ
+upgrade_enable_jump_double	二段ジャンプ
+upgrade_fall_dampeners	落下ダンパー
+upgrade_static_dash	静電ダッシュ
+upgrade_jump_double	二段ジャンプ
+upgrade_minimap_resources	鉱物探知機
+upgrade_chargejump_1	加圧装置
+upgrade_locked	ロック中
+upgrade_armor_1_01_desc	最大体力 +1\nおぬしのアーマーに板を何枚か打ちつけてやろう。少しは丈夫になるじゃろ。
+upgrade_armor_1_02_desc	最大体力 +1\nちょいと溶接すりゃ、アーマーの継ぎ目がぴたりと合うはずじゃ。
+upgrade_armor_2_01_desc	最大体力 +1\n金属を焼き入れすりゃ、このアーマーはもっと身を守れるようになるぜ、相棒。
+upgrade_armor_2_02_desc	最大体力 +1\n上等な金属を重ねりゃ、とびきり頑丈にしてやれるぜ。
+upgrade_armor_3_01_desc	最大体力 +1\n手に入る最高級の金属で鋳造したアーマーでございます。
+upgrade_armor_3_02_desc	最大体力 +1\n極限の強度に達するまで、幾度も折り返して鍛えた金属でございます。
+upgrade_armor_reduce_1_desc	ダメージ 25% 軽減\nアーマーの角度を整え直せば、魔物の攻撃はまともに当たらんようになる。
+upgrade_water_1_01_desc	最大水量 +1\nその水タンクをちいとばかし広げてやろう。
+upgrade_water_1_02_desc	最大水量 +1\n今のタンクの隣に、もう一つ付け足せそうじゃな。
+upgrade_water_2_01_desc	最大水量 +1\n古いタンクは外すことになるが、もっとでかいのが入るはずだぜ、旦那。
+upgrade_water_2_02_desc	最大水量 +1\nでかけりゃでかいほどいい。ちょいと中身を動かすだけさ。
+upgrade_water_3_01_desc	最大水量 +1\n正確な容量はわたくしにも測りかねます。事実上の無限、といったところでしょうか。
+upgrade_water_3_02_desc	最大水量 +1\nこだま……こだま……こだま……。底はどこかにあるのでしょう、きっと。
+upgrade_water_process_1_desc	水たまりから得る水 +50%\n見つけた水を一滴も漏らさぬための密閉材じゃ。
+upgrade_light_1_01_desc	明かりの持続時間 +60秒\n炉を薪から石炭に替えりゃ、ちいとばかし長く照らせるぞ。
+upgrade_light_2_01_desc	明かりの持続時間 +60秒\n石油だ！ これからは石油の時代だぜ、坊主。
+upgrade_light_3_01_desc	明かりの持続時間 +60秒\n物理学の最先端でございます。あなた様をスターのごとく輝かせますぞ。
+upgrade_pouch_1_01_desc	持ち物枠 +1\nでかい獲物を持ち帰りたけりゃ、もっと大きなポーチがいるじゃろ。
+upgrade_pouch_1_02_desc	持ち物枠 +1\n腰を据えて踏ん張りゃ、このポーチも担げるはずじゃ。
+upgrade_pouch_1_03_desc	持ち物枠 +1\nわし一人で作れるのは、このポーチが一番でかいわい。
+upgrade_pouch_2_01_desc	持ち物枠 +1\n駅馬車みてえに広々してるぜ、こいつは。
+upgrade_pouch_2_02_desc	持ち物枠 +1\nこのポーチの生地はよく伸びて便利なんだ。上等そのものだぜ。
+upgrade_pouch_3_01_desc	持ち物枠 +1\n三重縫いに二重張り。どんな過酷な荷でも山ほど運べます。
+upgrade_pickaxe_pre_desc	そのツルハシを研いでやろう。もっと硬い土も掘れるようになるぞ。
+upgrade_pickaxe_1_01_desc	地面へのダメージ +2\n少なくとも今のよりは頑丈じゃ。
+upgrade_pickaxe_1_02_desc	地面へのダメージ +2\n刃にスズを少し混ぜりゃ、強くなるはずじゃ。
+upgrade_pickaxe_1_03_desc	地面へのダメージ +2\nこいつは極上の金属じゃぞ。混じりけなしじゃ。
+upgrade_pickaxe_1_04_desc	地面へのダメージ +2\n刃を焼き入れしてやろう。掘る力が増すはずじゃ。
+upgrade_pickaxe_2_01_desc	地面へのダメージ +2\nあんたみたいな冒険家にぴったりの、がっしりしたツルハシさ。
+upgrade_pickaxe_2_02_desc	地面へのダメージ +2\n液体銀の芯を入れりゃ、振りにずしりと重みが乗るぜ。
+upgrade_pickaxe_2_03_desc	地面へのダメージ +2\n芯を純金に替えりゃ、振りがもっと重くなるってもんだ。
+upgrade_pickaxe_2_04_desc	地面へのダメージ +2\nこのツルハシを一言で表すなら「頑丈」だな。
+upgrade_pickaxe_3_01_desc	地面へのダメージ +2\n鋭く、強靭。おまけに色も選べますぞ。
+upgrade_pickaxe_3_02_desc	地面へのダメージ +2\n硬度の格上げは、いつだって歓迎すべきものでございます。
+upgrade_pickaxe_3_03_desc	地面へのダメージ +2\nお値段が張るのは、この見事な色だけが理由ではございません。
+upgrade_pickaxe_3_04_desc	地面へのダメージ +2\nこれ以上ない硬さ。色あせぬ美しさは、おまけにすぎません。
+upgrade_pickaxe_speed_1_desc	ツルハシの速度 +20%\n空気力学だぜ、相棒！ こいつを施せば、ツルハシがバターみてえに空を切る。
+upgrade_pickaxe_damage_1_desc	敵へのダメージ +1\nツルハシの先にこれを塗っておくか？ たいていの魔物はあっという間じゃ。
+upgrade_drill_1_01_desc	地面へのダメージ +4\nドリルマスター3000は、硬い土をかき出す最新の溝付きドリルヘッドだ。
+upgrade_drill_1_02_desc	地面へのダメージ +4\nドリル・オ・トロンこそ、ドリルヘッド技術の最新最強モデルさ。
+upgrade_drill_2_01_desc	地面へのダメージ +4\nドリルスター！ 代用品など認められません。
+upgrade_drill_2_02_desc	地面へのダメージ +4\nハイパードリルなら、ダイヤをちりばめた白金でもつっかえずに貫けますぞ。
+upgrade_drill_efficiency_1_desc	ドリルの水消費 -33%\n摩擦が減るから、水の節約になるぜ。
+upgrade_punch_1_01_desc	地面へのダメージ +2、敵へのダメージ +1\n岩どもは何に殴られたかもわかりますまい。恋と採掘に反則なし、ですな。
+upgrade_punch_1_02_desc	地面へのダメージ +2、敵へのダメージ +1\n力をより効率よく溜められるようになりました。
+upgrade_punch_1_03_desc	地面へのダメージ +2、敵へのダメージ +1\nリオ・グランデのこちら側で、これ以上荒っぽい強化はございませんぞ。
+upgrade_punch_speed_1_desc	スチームパンチの溜め速度 +50%\n適切に潤滑すれば、出力を高められます。
+upgrade_dynamite_desc	使い方は簡単じゃ。木っ端みじんにしたいものに投げつけりゃいい。自分の爆風に巻き込まれんようにな。
+upgrade_ladder_desc	持っておくと便利じゃぞ。積み重ねりゃ、厄介な場所からも抜け出せる！
+upgrade_lamp_desc	置き型のランプじゃ。明るくしておきたい場所の目印になるぞ。
+upgrade_teleporter_desc	ジョーの奇妙な装置じゃ。タンブルトンへの近道を作るのに使っとった。試してみるがいい。
+upgrade_chargejump_desc	スチームジャンプの水消費 -50%\nこの追加の圧力室で、スチームジャンプの効率が上がるぞ。
+restore_health	体力
+restore_health_desc	ひとつ元気づけて、体力を満タンにしてやろう。
+buy_failed_too_expensive_Cranky	すまんが、おぬしには買えんな。
+buy_failed_full_Cranky	それはもう十分じゃろ。
+buy_failed_locked_Cranky	こいつはもう少しいじる必要があるんじゃ。
+buy_failed_too_expensive_Jack	これ以上はまけられねえよ、相棒。
+buy_failed_full_Jack	そいつはもう満タンだぜ。
+buy_failed_locked_Jack	あんたにはまだ早いな。今のあんたに合うものは、他の店にあるかもしれねえぜ。
+buy_failed_too_expensive_Dandy	適正な価格かと存じますが。
+buy_failed_full_Dandy	お使いになる以上の品をお売りするなど、とんでもございません。
+buy_failed_locked_Dandy	申し訳ございません、あなた様の型には対応しておりません。他の店にもっとふさわしい品があるかと。
+character_unknown	？？？
+character_rusty	ラスティ
+character_dorothy	ドロシー
+character_cranky	クランキー
+character_lola	ローラ
+character_jack	ビフ
+character_dandy	ダンディ
+character_hola	オラ
+character_joe	ボルトボット
+banner_pickup_header	アイテム入手
+banner_upgrade_header	テクノロジー同化
+banner_bought_header	強化を購入
+banner_bought_text	%1% ランク%2%
+banner_upgrade_item_header	アイテム解禁
+banner_level_header	新エリア
+banner_level_archaea	アーキア
+banner_level_tumbleton	タンブルトン
+banner_level_old_world	オールドワールド
+banner_level_vectron	ベクトロン
+banner_sell_text	$%1% 獲得！
+banner_upgrade_unlocked	強化が解禁！
+banner_shop_unlocked	町が発展！
+expbar_header	お宝ポイント：
+banner_new_quest_header	新しいクエスト
+exp_bar_level	レベル：
+exp_bar_next_level	次まで：
+found_secret	隠しエリア！
+banner_quest_return	町に戻れ
+banner_quest_pickaxe	ジョーを探せ
+banner_quest_lever	レバーを探せ
+banner_quest_mining	鉱石を掘れ
+banner_quest_sell	戦利品を売れ
+banner_quest_explore	洞窟を探索せよ
+banner_quest_explore2	深部を探索せよ
+banner_quest_explore3	探索を続けよ
+banner_quest_oldworld	オールドワールド探索
+banner_quest_vectron	ベクトロン探索
+banner_quest_boss	攻撃せよ
+banner_quest_bossdoor	扉に入れ
+banner_quest_generator	発電機を破壊せよ
+ui_back	戻る
+ui_self_destruct	自爆
+ui_options	オプション
+effectsvolume	効果音
+musicvolume	音楽の音量
+ui_restart_demo	デモをやり直す
+ui_confirm_restart_demo	本当にやり直しますか？
+ui_main_menu	タイトルへ
+ui_continue	続ける
+ui_paused	ポーズ中
+ui_game_over_info	ラスティは壊れてしまった。\n修理費：$%1%（50%%）
+ui_game_over_continue	続ける
+ui_game_over_try_again	やり直す
+ui_confirm_self_destruct	自爆して、料金を払ってタンブルトンで復活しますか？
+ui_confirm_self_destruct_cave	自爆して、このエリアを最初からやり直しますか？
+ui_confirm_main_menu	本当に終了しますか？ セーブしていない進行状況は失われます。
+ui_confirm_buy_upgrade	%1% を購入しますか？\n所持金：%2%、オーブ：%3%
+ui_saved_game	セーブしました
+ui_press_x_again_to_skip_conversation	もう一度Xを押すと会話をスキップします。
+ui_conversation_name_separator	：
+ui_conversation_ellipsis_start	……
+ui_conversation_ellipsis_end	……
+ui_exitshop	出る
+ui_buyitem	買う
+menu_slot_0_number	記録A
+menu_slot_1_number	記録B
+menu_slot_2_number	記録C
+menu_play	プレイ
+menu_start	スタート
+menu_press_x_to_skip	Xを押すとスキップします。
+message_yes	はい
+message_no	いいえ
+message_question	このスロットを消去しますか？
+menu_stats_title	～クリア記録～
+menu_stat_time	プレイ時間：
+menu_stat_gold	獲得金額：
+menu_stat_orbs	獲得オーブ：
+menu_stat_deaths	死亡回数：
+inventory_no_selection	未選択
+inventory_slot_locked	ロック中
+inventory_slot_empty	空き
+inventory_slot_format	%1%：$%2%（合計：$%3%）
+inventory_slot_format_gem	%1%：$%2%
+inventory_haul	合計価値：
+inventory_depth	深さ：
+resource_ore_trashium	ガラクタ鉱
+resource_ore_copper	銅
+resource_ore_ironium	アイアニウム
+resource_ore_silver	銀
+resource_ore_dolomite	苦灰石
+resource_ore_bronzite	古銅輝石
+resource_ore_chocolotite	チョコロタイト
+resource_ore_galena	方鉛鉱
+resource_ore_gold	金
+resource_ore_biotite	黒雲母
+resource_ore_obsidian	黒曜石
+resource_ore_lazurite	青金石
+resource_ore_uranium	ウラン
+resource_ore_beryllium	ベリリウム
+resource_ore_red_gold	赤金
+resource_ore_purpletite	パープライト
+resource_ore_ambrium	アンブリウム
+resource_ore_meteorrock	隕石
+resource_ore_unobtanium	アンオブタニウム
+resource_ore_gravitonium	グラビトニウム
+resource_ore_darkmatter	ダークマター
+resource_crystal_citrine	シトリン
+resource_crystal_quartz	水晶
+resource_crystal_amethyst	アメジスト
+resource_crystal_avenyurine	アベンチュリン
+resource_gem_zoisite	ゾイサイト
+resource_gem_topaz	トパーズ
+resource_gem_emerald	エメラルド
+resource_gem_ruby	ルビー
+resource_gem_diamond	ダイヤモンド
+resource_coin	コイン
+inventory_full	いっぱい！
+buildings_max	多すぎる！
+buildings_out_of_stock	品切れ！
+buildings_not_here	ここは無理！
+lamps_too_close	近すぎる！
+light_time_depleted	明かりが……
+resource_pickup	%1%（$%2%）
+need_water	水が……
+next	次へ
+dig_text	掘る
+run_text	走る
+runjump_text	走る＋ジャンプ
+chargejump_text	スチームジャンプ
+drill_text	ドリル
+toggle_kit_text	装備切り替え
+walljump_text	壁ジャンプ
+doublejump_text	静電ダッシュ
