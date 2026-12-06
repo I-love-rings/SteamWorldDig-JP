@@ -1,0 +1,16 @@
+# 公開してよいものだけを許可する（ゲーム本体由来のファイルは一切含めない）
+/*
+!/.gitignore
+!/README.md
+!/tools/
+!/translation/
+!/patch/
+
+# 元ゲームの英語テキストや試作用スクリプトは除外
+/translation/source_en.txt
+/tools/make_test.ps1
+
+# patch はソースと同梱フォントのみ
+/patch/*
+!/patch/src/
+!/patch/font/
